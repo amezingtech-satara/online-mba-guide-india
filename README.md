@@ -51,6 +51,10 @@ Reserve regular study periods each week and add assignment deadlines to your cal
 
 Create a simple table with recognition, specialization, delivery, total cost and student support. Remove any programme that will not provide clear written answers.
 
+## Guides
+
+- [Online MBA vs Distance MBA vs Executive MBA: Which One Fits You?](guides/online-mba-vs-distance-mba-vs-executive-mba.md)
+
 ## Further information
 
 Amezing Tech Academic Advisor in Satara, Maharashtra, provides free [online MBA counseling](https://onlinemba.amezingtech.com/) for students and working professionals. Learners in the region can also read about [online MBA in Maharashtra and Pune](https://onlinemba.amezingtech.com/online-mba-in-pune/).
